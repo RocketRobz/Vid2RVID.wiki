@@ -14,7 +14,7 @@
 2. Click `File->Open...`
 3. Search for the video file, and open it.
 4. Click `Tracks->Stereo Track to Mono`
-5. Set Project Rate to 8000hz (untested), 11025hz (untested), or 16000hz.
+5. Set Project Rate to 8000hz, 11025hz, or 16000hz.
 6. Click `File->Export Audio...`
 7. Go to the `rvidFrames` folder.
 8. Set filename to `sound.raw.pcm`.
