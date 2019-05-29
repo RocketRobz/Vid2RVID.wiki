@@ -34,7 +34,7 @@
 8. Under `New size`, change the top-left number to `256`.
 9. Under `Codec-friendly sizing`, click `Multiples of 2`.
 10. (Optional) If you still notice any blockiness after resizing, then download and use a de-blocking filter.
-11. If you want interlaced video (a way of increasing the frame rate), add the `interlaced video` filter, and set it to "Even fields first".
+11. If you want interlaced video (a way of increasing the frame rate), add the `interlaced` filter, and set it to "Even fields first".
 12. Click `Video->Frame Rate...`
 13. If the frame rate is shown as `current: 23.????`, then under `Frame rate conversion`, click `Convert to fps`, and type in `24`.    
     If the frame rate is above `24.????`, or if the resulting .rvid lags, then under `Frame rate conversion`, click `Convert to fps`, and type in `24`, `15`, or `10`.
