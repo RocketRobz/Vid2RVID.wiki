@@ -3,10 +3,8 @@
 1. Download Vid2RVID above.
 2. Download an earlier build of [VirtualDub2](https://sourceforge.net/projects/vdfiltermod/files/VirtualDub%20pack/version%2020/VirtualDub2_42671.zip/download).
 3. Download and install [Audacity](https://www.audacityteam.org/download/).
-4. (If using Windows) Download and install MinGW.
-5. (Still, if using Windows) Go into it's folder, then copy both `libgcc_s_dw2-1.dll` and `libstdc++-6.dll` to the same directory as `Vid2RVID.exe`.
-6. PC: Create a folder called `rvidFrames` in the same directory as `Vid2RVID.exe`.
-7. DS/DSi: Create a folder called `rvidFrames` on the SD root.
+4. PC: Create a folder called `rvidFrames` in the same directory as `Vid2RVID.exe`.    
+   DS/DSi: Create a folder called `rvidFrames` on the SD root.
 
 ### Converting the sound (If your video has audio)
 
@@ -36,13 +34,14 @@
 8. Under `New size`, change the top-left number to `256`.
 9. Under `Codec-friendly sizing`, click `Multiples of 2`.
 10. (Optional) If you still notice any blockiness after resizing, then download and use a de-blocking filter.
-11. Click `Video->Frame Rate...`
-12. If the frame rate is shown as `current: 23.????`, then under `Frame rate conversion`, click `Convert to fps`, and type in `24`.    
+11. If you want interlaced video (a way of increasing the frame rate), add the "interlaced video", and set it to "Even fields first".
+12. Click `Video->Frame Rate...`
+13. If the frame rate is shown as `current: 23.????`, then under `Frame rate conversion`, click `Convert to fps`, and type in `24`.    
     If the frame rate is above `24.????`, or if the resulting .rvid lags, then under `Frame rate conversion`, click `Convert to fps`, and type in `24`, `15`, or `10`.
-13. Click `File->Export->Image sequence...`
-14. Set the exact following in this screenshot: ![VirtualDub settings](https://gbatemp.b-cdn.net/data/attachments/167/167208-071899ceb01486f860ab1f318f7ca409.jpg)    
+14. Click `File->Export->Image sequence...`
+15. Set the exact following in this screenshot: ![VirtualDub settings](https://gbatemp.b-cdn.net/data/attachments/167/167208-071899ceb01486f860ab1f318f7ca409.jpg)    
     and click `...` to find the `rvidFrames` folder.
-15. Click `OK` to export the frames.
+16. Click `OK` to export the frames.
 
 ### Making the .rvid file
 
