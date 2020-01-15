@@ -57,7 +57,7 @@
 
     Example result:    
     > FRAMES = 1000    
-    FRAMES = 24    
+    FPS = 24    
     V_RES = 144    
     HAS_SOUND = 1    
     AUDIO_HZ = 16000    
