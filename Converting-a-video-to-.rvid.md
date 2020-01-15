@@ -51,16 +51,16 @@
     > FRAMES = (Number shown on .png of last frame)    
     FPS = (The frame rate number you're using)    
     V_RES = (The vertical resolution of the .png)    
-    HAS_SOUND = (Video has sound)
-    AUDIO_HZ = (hz of the audio/sound)
-    COMPRESSED = (Video will be compressed via LZ77)
+    HAS_SOUND = (Video has sound)    
+    AUDIO_HZ = (hz of the audio/sound)    
+    COMPRESSED = (Video will be compressed via LZ77)    
 
     Example result:    
     > FRAMES = 1000    
     FRAMES = 24    
     V_RES = 144    
-    HAS_SOUND = 1
-    COMPRESSED = 1
+    HAS_SOUND = 1    
+    COMPRESSED = 1    
 4. Save as `info.ini` in the `rvidFrames` folder.
 5. Open `Vid2RVID.exe`, or if on the DS console, `Vid2RVID.nds`.
 6. Press `A` to start the conversion.
