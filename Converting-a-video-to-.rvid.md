@@ -60,7 +60,7 @@
     FRAMES = 24    
     V_RES = 144    
     HAS_SOUND = 1    
-    AUDIO_HZ = 16000
+    AUDIO_HZ = 16000    
     COMPRESSED = 1    
 4. Save as `info.ini` in the `rvidFrames` folder.
 5. Open `Vid2RVID.exe`, or if on the DS console, `Vid2RVID.nds`.
