@@ -1,6 +1,6 @@
 ### Preparation
 
-1. Download Vid2RVID above.
+1. Download Vid2RVID [here](https://github.com/RocketRobz/Vid2RVID/releases).
 2. Download an earlier build of [VirtualDub2](https://sourceforge.net/projects/vdfiltermod/files/VirtualDub%20pack/version%2020/VirtualDub2_42671.zip/download).
 3. Download and install [Audacity](https://www.audacityteam.org/download/).
 4. PC: Create a folder called `rvidFrames` in the same directory as `Vid2RVID.exe`.    
