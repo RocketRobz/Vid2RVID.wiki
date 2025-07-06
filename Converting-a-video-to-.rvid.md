@@ -39,7 +39,7 @@
 13. If the frame rate is shown as `current: 23.????`, then under `Frame rate conversion`, click `Convert to fps`, and type in `24`.    
     If the frame rate is above `24.????`, or if the resulting .rvid lags, then under `Frame rate conversion`, click `Convert to fps`, and type in `24`, `15`, or `10`.
 14. Click `File->Export->Image sequence...`
-15. Set the exact following in this screenshot: ![VirtualDub settings](https://gbatemp.net/attachments/vdub-export-settings-png.167820/)    
+15. Set the exact following in this screenshot: ![VirtualDub settings](https://github.com/RocketRobz/Vid2RVID/blob/master/vDub%20export%20settings.png?raw=true)    
     and click `...` to find the `rvidFrames` folder.
 16. Click `OK` to export the frames.
 
