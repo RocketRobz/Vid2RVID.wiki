@@ -66,5 +66,5 @@
 5. Open `Vid2RVID.exe`, or if on the DS console, `Vid2RVID.nds`.
 6. Press `A` to start the conversion.
 7. If `sound.raw.pcm` is found in `rvidFrames`, you'll be asked what sample rate the sound is.    
-    Go for the project rate you used in Audacity.    
+    Choose the project rate you used in Audacity.    
 8. You're done! Rename `new.rvid` to a new filename with `.rvid` at the end, then copy it to your SD card to play in the Rocket Video Player!
